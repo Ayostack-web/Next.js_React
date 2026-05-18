@@ -1,30 +1,25 @@
+import GalleryApp from "./component/React.memo,usememo, usecallback";
+import TaskManagerApp from "./component/UserReducerContextApi";
+import SearchApp from "./component/UseState&UseEffect";
+import AdvancedPatternsApp from "./component/advanced component patterns";
+import DashboardApp from "./component/Complete Dashboard App";
+import ECommerceCartApp from "./E-Commerce Cart ";
+import TaskDashboard from "./component/Taskboard";
+import JobPortalApp from "./component/Jobportal";
 
-"use client"
-import { useState } from 'react'
-import Header from './component/Header'
-import Hero from './component/Hero'
-import About from './component/About'
-import Skills from './component/Skills'
-import Project from './component/project'
-import Achievement from './component/Achievement'
-import Footer from './component/Footer'
-import Donate from './component/DonateCTA'
-import Give from './component/Give'
-export default function Home() {
-    const [showPledge, setShowPledge] = useState(false);
-  return (
-  <div>
-<Header/>
-<Hero/>
-<About/>
-<Project/>
-<Skills/>
-<Achievement/>
-<Give onOpenPledge={() => setShowPledge(true)} />
-{showPledge && <Donate onClose={() => setShowPledge(false)} />}
-<Footer/>
-  </div>
-      );
+export default function Page() {
+    return (
+        <main className="space-y-6 py-4 sm:py-6">
+            <ECommerceCartApp />
+           <SearchApp />
+           <TaskManagerApp />
+                     <TaskDashboard />
+                     <JobPortalApp />
+            <GalleryApp />
+            <AdvancedPatternsApp />
+          <DashboardApp />
+        </main>
+    );
 }
 
 

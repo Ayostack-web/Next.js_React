@@ -1,5 +1,9 @@
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
 @import "tailwindcss";
-
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -25,3 +29,4 @@ body,html {
   font-family: Arial, Helvetica, sans-serif;
   scroll-behavior: smooth;
 }
+

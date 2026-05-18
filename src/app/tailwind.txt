@@ -1,0 +1,229 @@
+
+/* ==========================================
+   🎭 COMMON PATTERNS (Copy-Paste Ready!)
+   ========================================== */
+
+/* CENTER DIV (MVP Pattern!) */
+<div className="flex items-center justify-center h-screen">
+  Centered Content
+</div>
+
+/* CARD */
+<div className="bg-white rounded-lg shadow-md p-6">
+  Card Content
+</div>
+
+/* RESPONSIVE GRID */
+<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+  Cards...
+</div>
+
+/* PAGE LAYOUT */
+<div className="container mx-auto px-4 py-8">
+  Page Content
+</div>
+
+/* BUTTON (Primary) */
+<button className="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">
+  Click Me
+</button>
+
+<!-- INPUT FIELD -->
+<input class="w-full border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+
+<!-- FLEX ROW WITH SPACE -->
+<div class="flex items-center justify-between">
+  <span>Left</span>
+  <span>Right</span>
+</div>
+
+/* AVATAR */
+<div className="w-10 h-10 bg-gray-300 rounded-full"></div>
+
+/* BADGE */
+<span className="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded">
+  Badge
+</span>
+
+/* ALERT BOX */
+<div className="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+  Error message here
+</div>
+
+/* LOADING SKELETON */
+<div className="animate-pulse bg-gray-200 h-4 w-full rounded"></div>
+
+/* STICKY HEADER */
+<header className="sticky top-0 bg-white shadow-sm z-50">
+  Navbar
+</header>
+
+/* SIDEBAR LAYOUT */
+<div className="flex h-screen">
+  <aside className="w-64 bg-gray-900 text-white">Sidebar</aside>
+  <main className="flex-1 p-6">Content</main>
+</div>
+
+/* ==========================================
+   🎯 MOST USED CLASS COMBINATIONS
+   ========================================== */
+
+/* Container */
+.container mx-auto px-4
+
+/* Flex Center */
+.flex items-center justify-center
+
+/* Card */
+.bg-white rounded-lg shadow p-6
+
+/* Responsive Grid */
+.grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4
+
+/* Input */
+.w-full border rounded px-3 py-2
+
+/* Button */
+.px-4 py-2 rounded font-medium
+
+/* Modal Overlay */
+.fixed inset-0 bg-black bg-opacity-50
+
+/* ==========================================
+   🚀 PRO TIPS
+   ========================================== */
+
+/* 1. Mobile First! Always design for phone first */
+/* 2. Use "container mx-auto" for centered content */
+/* 3. flex + items-center + justify-between = 50% of layouts */
+/* 4. grid + gap-4 = 30% of layouts */
+/* 5. p-4, p-6, px-4, py-2 = Most common spacings */
+/* 6. Shadow + rounded-lg = Instant card */
+/* 7. hover: transition-all = Smooth animations */
+/* 8. className order: layout → spacing → sizing → colors → effects */
+
+/* ==========================================
+   💡 CLASS NAME ORDER (Best Practice)
+   ========================================== */
+
+/* Always follow this order: */
+/* 1. Display (flex, grid) */
+/* 2. Position (relative, absolute) */
+/* 3. Sizing (w-full, h-screen) */
+/* 4. Spacing (p-4, m-2) */
+/* 5. Typography (text-lg, font-bold) */
+/* 6. Colors (bg-white, text-gray-900) */
+/* 7. Borders (border, rounded) */
+/* 8. Effects (shadow-md) */
+/* 9. States (hover:, focus:) */
+/* 10. Responsive (md:, lg:) */
+
+/* Example: */
+<div className="flex items-center w-full p-4 text-lg font-bold bg-white border rounded-lg shadow-md hover:shadow-xl md:p-6">
+  Perfect Order!
+</div>
+
+/* ==========================================
+   🔥 COMMON MISTAKES TO AVOID
+   ========================================== */
+
+/* ❌ Wrong */
+<div className="flex flex-wrap gap-sm">  /* no such thing! */
+
+/* ✅ Correct */
+<div className="flex flex-wrap gap-2">
+
+/* ❌ Wrong */
+<div className="text-red">  /* missing number! */
+
+/* ✅ Correct */
+<div className="text-red-500">
+
+/* ❌ Wrong */
+<div className="w-100">  /* not a Tailwind class! */
+
+/* ✅ Correct */
+<div className="w-full">  /* or w-64, w-96, etc. */
+
+/* ❌ Wrong */
+<div className="m-4 p-4 w-full h-full flex text-center font-bold bg-blue">
+  /* Order is messy */
+</div>
+
+/* ✅ Correct */
+<div className="flex h-full w-full m-4 p-4 text-center font-bold bg-blue-500 text-white">
+  /* Neat ordering */
+</div>
+
+/* ==========================================
+   🎨 TAILWIND COLORS QUICK REFERENCE
+   ========================================== */
+
+/* Gray (Most used!) */
+gray-50  /* Nearly white */
+gray-100 /* Very light */
+gray-200 /* Light border */
+gray-300 /* Border */
+gray-400 /* Placeholder text */
+gray-500 /* Secondary text */
+gray-600 /* Body text */
+gray-700 /* Dark text */
+gray-800 /* Very dark */
+gray-900 /* Almost black */
+
+/* Colors you'll actually use */
+blue-500   /* Links */
+blue-600   /* Primary buttons */
+red-500    /* Errors, delete */
+green-500  /* Success */
+yellow-500 /* Warnings */
+purple-500 /* Special accents */
+
+/* ==========================================
+   📊 ANIMATION & TRANSITIONS
+   ========================================== */
+
+transition-all      /* Animate everything */
+transition-colors   /* Animate colors only */
+transition-opacity  /* Animate opacity only */
+duration-150        /* 150ms */
+duration-300        /* 300ms */
+duration-500        /* 500ms */
+ease-in-out         /* Smooth easing */
+animate-spin        /* Rotate forever */
+animate-pulse       /* Fade in/out */
+animate-bounce      /* Bounce */
+
+/* Common hover transition */
+<button className="transition-all duration-200 hover:scale-105 hover:shadow-lg">
+  Smooth Button
+</button>
+
+/* ==========================================
+   🛠️ CUSTOM ARBITRARY VALUES
+   ========================================== */
+
+/* When you need exact values */
+w-[350px]           /* Exact width */
+h-[500px]           /* Exact height */
+mt-[7px]            /* Exact margin */
+text-[13px]         /* Exact font size */
+bg-[#ff6347]        /* Exact color */
+rounded-[8px]       /* Exact border radius */
+
+/* ==========================================
+   🎯 QUICK REFERENCE CARD
+   ========================================== */
+
+/* LAYOUT: flex, grid, container, relative, absolute */
+/* SPACING: p-4, m-4, px-6, py-2, gap-4 */
+/* SIZING: w-full, h-10, max-w-lg */
+/* TEXT: text-lg, font-bold, text-center */
+/* COLOR: bg-white, text-gray-900, border-gray-300 */
+/* EFFECTS: shadow-md, rounded-lg */
+/* STATES: hover:bg-blue-700, focus:ring-2 */
+/* RESPONSIVE: md:flex, lg:grid-cols-3 */
+
+
+/* Cheat Sheet: https://nerdcave.com/tailwind-cheat-sheet */
+/* UI Blocks: https://tailblocks.cc */
